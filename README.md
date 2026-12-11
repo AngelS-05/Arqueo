@@ -1,7 +1,9 @@
 # Arqueo de turno
 
 PWA en español para registrar el arqueo de una gasolinera. Los datos se guardan automáticamente en el `localStorage` del dispositivo; no hay servidor ni sincronización entre dispositivos.
-Cada descuento también registra su número de factura y aparece con ese número en el reporte.
+Cada turno pide el rango de facturas y valida que no haya números fuera de rango o repetidos. Los descuentos también usan número de factura. El cuadre admite conteo por denominaciones y genera reportes PDF con jsPDF incluido en la app, sin CDN.
+
+Los datos existentes se conservan al actualizar: los turnos antiguos sin factura inicial la pedirán al volver a abrir la app. Las lecturas y los registros guardados no se eliminan durante la migración local.
 
 ## Probar en desarrollo
 
